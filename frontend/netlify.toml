@@ -4,7 +4,7 @@
 
 [build.environment]
   NODE_VERSION = "18"
-  REACT_APP_API_URL = "https://secure-auth-system-gyph.onrender.com/api"
+  REACT_APP_API_URL = "https://secure-auth-system-gyph.onrender.com"
 
 [[redirects]]
   from = "/*"

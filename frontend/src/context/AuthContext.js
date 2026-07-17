@@ -2,6 +2,9 @@ import { createContext, useContext, useState, useEffect } from 'react';
 import axios from 'axios';
 import toast from 'react-hot-toast';
 
+// Set Axios base URL
+axios.defaults.baseURL = process.env.REACT_APP_API_URL;
+
 // Create Auth Context
 const AuthContext = createContext();
 
