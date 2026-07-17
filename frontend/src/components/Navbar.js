@@ -46,7 +46,7 @@ const Navbar = () => {
             >
               {user?.profileImage ? (
                 <img 
-                  src={`${import.meta.env.VITE_API_URL}${user.profileImage}`} 
+                  src={`${process.env.REACT_APP_API_URL}${user.profileImage}`} 
                   alt="Profile" 
                   className="profile-image"
                 />
