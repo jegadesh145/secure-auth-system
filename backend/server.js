@@ -12,6 +12,9 @@ const adminRoutes = require('./routes/adminRoutes');
 
 const app = express();
 
+// Trust proxy (for Render and other proxy services)
+app.set('trust proxy', 1);
+
 // ==============================
 // Security Middleware
 // ==============================

@@ -86,7 +86,7 @@ jspm_packages/
 .tern-port
 
 # Prisma
-prisma/migrations/
+# prisma/migrations/  # Commented out - migrations must be committed for deployment
 
 # Uploads
 uploads/*
