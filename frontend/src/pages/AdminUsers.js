@@ -180,7 +180,7 @@ const AdminUsers = () => {
                       <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
                         {user.profileImage ? (
                           <img 
-                            src={`http://localhost:5000${user.profileImage}`} 
+                            src={`${import.meta.env.VITE_API_URL}${user.profileImage}`} 
                             alt={user.name}
                             style={{ 
                               width: '40px', 
